@@ -40,7 +40,47 @@ As evidências foram registradas por meio de capturas de tela e arquivos JSON ex
 
 Principais arquivos:
 
+### TA-01 – Login
 
+![TA-01 Login aprovado](<evidencias/TA-01 Login passou.png>)
+
+[Gravação TA-01 – Login](<gravacoes/TA-01_ Login.json>)
+
+### TA-01 – Regressão
+
+![TA-01 Regressão aprovada](<evidencias/TA-01 regressao passou.png>)
+
+[Gravação TA-01 – Regressão](<gravacoes/TA-01_regressão.json>)
+
+### TA-02 – Login inválido
+
+![TA-02 Login inválido aprovado](<evidencias/TA-02 Login invalido passou.png>)
+
+[Gravação TA-02 – Login inválido](<gravacoes/TA-02 Login invalido.json>)
+
+### TA-03 – Adicionar ao carrinho
+
+![TA-03 Adicionar ao carrinho aprovado](<evidencias/TA-03 Adicionar ao carrinho passou.png>)
+
+[Gravação TA-03 – Adicionar ao carrinho](<gravacoes/TA-03 Adicionar ao carrinho.json>)
+
+### TA-03 – Regressão
+
+![TA-03 Regressão](<evidencias/TA-03 regressao.png>)
+
+[Gravação TA-03 – Regressão](<gravacoes/TA-03 Regressão.json>)
+
+### TA-04 – Finalizar compra
+
+![TA-04 Finalizar compra aprovada](<evidencias/TA-04 Finalizar compra passou.png>)
+
+[Gravação TA-04 – Finalizar compra](<gravacoes/TA-04 Finalizar compra.json>)
+
+### TA-04 – Regressão
+
+![TA-04 Regressão com defeito](<evidencias/TA-04-regressao-falhou-bug-nome.png>)
+
+[Gravação TA-04 – Regressão](<gravacoes/TA-04 Regressao.json>)
 
 As evidências demonstram os resultados obtidos durante a execução dos testes.
 
