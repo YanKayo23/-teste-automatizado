@@ -86,7 +86,7 @@ Principais arquivos:
 
 Demonstração da execução dos quatro testes automatizados utilizando o usuário `standard_user`.
 
-[Assistir ao vídeo de execução dos testes](evidencias/reproducao-standard-user.mp4)
+[Assistir ao vídeo de execução dos testes no YouTube](https://youtu.be/Ik3eifq0-Fg)
 
 As evidências demonstram os resultados obtidos durante a execução dos testes.
 
