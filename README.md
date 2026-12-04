@@ -82,6 +82,12 @@ Principais arquivos:
 
 [Gravação TA-04 – Regressão](<gravacoes/TA-04 Regressao.json>)
 
+### Vídeo de execução dos testes
+
+Demonstração da execução dos quatro testes automatizados utilizando o usuário `standard_user`.
+
+[Assistir ao vídeo de execução dos testes](evidencias/reproducao-standard-user.mp4)
+
 As evidências demonstram os resultados obtidos durante a execução dos testes.
 
 ## 6. Problemas Encontrados
