@@ -1,4 +1,4 @@
-# -teste-automatizado
+# teste-automatizado
 Testes automatizados no SauceDemo - Teste de Software
 
 ## Planejamento dos testes automatizados
